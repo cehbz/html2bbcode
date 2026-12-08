@@ -1,4 +1,4 @@
-module github.com/charles-haynes/html2bbcode
+module github.com/cehbz/html2bbcode
 
 go 1.25.0
 
